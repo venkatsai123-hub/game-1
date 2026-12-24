@@ -1,0 +1,6 @@
+{
+  "name": "REALROUTE — Drive Your World",
+  "description": "A realistic 3D location-based driving simulator featuring Indian roads across Hyderabad, Toopran NH-44, and Telangana with left-hand traffic, multi-vehicle physics, cockpit view, and transparent map provenance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
